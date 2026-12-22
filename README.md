@@ -71,9 +71,10 @@ curl https://thedailycron.com/mcp \
 
 ## Technical details
 
-- Transport: Streamable HTTP without session, JSON-RPC 2.0 messages sent with POST.
-- Protocol versions: `2025-11-25`, `2025-06-18`, `2025-03-26` and `2024-11-05`.
+- Transport: stateless Streamable HTTP, JSON-RPC 2.0 messages sent with POST. No `initialize` needed with `2026-07-28`; older clients can still use the handshake at the same address.
+- Protocol versions: `2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26` and `2024-11-05`.
 - Authentication: none.
+- Errors: a missing or invalid argument comes back with `isError: true` and the name of the field.
 - Rate limit: five requests per second per IP address, with some leeway for bursts (HTTP 429 beyond).
 - Official MCP Registry: [`com.thedailycron/news`](https://registry.modelcontextprotocol.io/). The registry manifest is in [`server.json`](server.json).
 
