@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thedailycron/news",
+  "title": "The Daily Cron",
+  "description": "French crypto and tech news: daily brief, article search, full articles with sources, crypto prices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thedailycron.com/en/mcp/",
+  "repository": {
+    "url": "https://github.com/dailycronmedia/thedailycron-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thedailycron.com/mcp"
+    }
+  ]
+}
